@@ -27,25 +27,25 @@ Set-Location .\studio-shikagami-team-win
 李鹏：
 
 ```powershell
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\install-lipeng.ps1 -ProjectRoot 'D:\Cocos\YourProject'
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\install-lipeng.ps1 -ProjectRoot 'D:\Project\YourProject'
 ```
 
 mark：
 
 ```powershell
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\install-mark.ps1 -ProjectRoot 'D:\Cocos\YourProject'
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\install-mark.ps1 -ProjectRoot 'D:\Project\YourProject'
 ```
 
 泽锋：
 
 ```powershell
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\install-zefeng.ps1 -ProjectRoot 'D:\Cocos\YourProject'
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\install-zefeng.ps1 -ProjectRoot 'D:\Project\YourProject'
 ```
 
 也可以使用统一入口：
 
 ```powershell
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\install.ps1 -Profile lipeng -ProjectRoot 'D:\Cocos\YourProject'
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\install.ps1 -Profile lipeng -ProjectRoot 'D:\Project\YourProject'
 ```
 
 安装器会：
@@ -58,7 +58,7 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\install.ps1 -P
 安装后可以直接对 Codex 说：
 
 ```text
-使用 $studio-shikagami 帮我查清这个 Cocos 问题，修完后用真实预览或构建证据验收。
+使用 $studio-shikagami 按我的岗位 profile 查清这个问题，处理完后用真实运行证据验收。
 ```
 
 ## 三个岗位的特化内容
