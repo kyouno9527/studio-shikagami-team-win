@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shikagami Windows 团队版"
+  short_description: "面向服务端、Cocos客户端与主程的Windows知行验结工作法"
+  default_prompt: "使用 $studio-shikagami 按当前同事 profile 处理这个技术任务，并用真实运行证据完成知—行—验—结。"
